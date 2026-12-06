@@ -18,7 +18,7 @@
     "type": "tsc --noEmit"
   },
   "devDependencies": {
-    "@types/chrome": "^0.3.9",
+    "@types/chrome": "^0.3.10",
     "@types/node": "^25.9.12",
     "knip": "^6.51.1",
     "oxfmt": "^0.71.0",
