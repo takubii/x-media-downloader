@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@types/chrome": "^0.3.10",
-    "@types/node": "^25.9.12",
+    "@types/node": "^25.9.13",
     "knip": "^6.55.0",
     "oxfmt": "^0.71.0",
     "oxlint": "^1.97.0",
